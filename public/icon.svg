@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDD0"/>
+      <stop offset="100%" stop-color="#FFF9B0"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- Lilac circle accent -->
+  <circle cx="256" cy="256" r="160" fill="#E8D7F1" opacity="0.6"/>
+  <!-- Letter L -->
+  <text x="256" y="310" font-family="Inter, system-ui, sans-serif" font-size="280" font-weight="700" fill="#3A4750" text-anchor="middle">L</text>
+  <!-- Small accent dot -->
+  <circle cx="370" cy="180" r="24" fill="#FFDCD2"/>
+</svg>
